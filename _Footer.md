@@ -1,1 +1,1 @@
-[CuraDiabetes.GitHub.io](https://curadiabetes.github.io)
+Check out our newly hosted webpage at [CuraDiabetes.GitHub.io](https://curadiabetes.github.io)
