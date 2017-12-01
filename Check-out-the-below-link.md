@@ -1,1 +1,0 @@
-[CuraDiabetes.GitHub.io](https://curadiabetes.github.io)
